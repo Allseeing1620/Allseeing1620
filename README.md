@@ -1,7 +1,7 @@
 ## Hi there, I'm Roman 👋
 
 <div style="
-  background-image: url('./pond.png');
+  background-image: url('./pond.jpg');
   background-size: cover;
   background-position: center;
   width: 320px;
